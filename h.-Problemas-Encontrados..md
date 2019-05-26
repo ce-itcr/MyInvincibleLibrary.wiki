@@ -1,0 +1,1 @@
+Diríjase a la pestaña de [Bugs](https://github.com/ce-itcr/MyInvincibleLibrary/labels/bug), para más información. En esta sección se detallan los problemas que no se pudieron solucionar en el desarrollo del trabajo.
