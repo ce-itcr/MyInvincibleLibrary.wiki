@@ -1,3 +1,7 @@
+<p align="center">
+  <img width=75% src="https://res.cloudinary.com/dek4evg4t/image/upload/v1558890277/CE2103/MyInvincibleLibrary/imagotype.png">
+</p>
+
 ## Descripción Detallada.
 
 MyInvincibleLibrary corresponde al _Proyecto III_ para el curso de _Algoritmos y Estructuras de Datos II (CE2103)_, el mismo consiste en la implementación de una aplicación para **almacenamiento de galerías de imágenes en bases de datos no relacionales** con redundancia. El presente es un sistema cliente/servidor que permite el almacenamiento de galerías de imágenes con posibilidad de **reponerse a fallos**. El sistema desarrollado cuenta con: 
