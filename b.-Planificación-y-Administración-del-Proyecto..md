@@ -1,9 +1,19 @@
 # 1. Lista de features e historias de usuario identificados en la especificación.
 
+## Historias de Usuario Generales
 | Historia de Usuario | Descripción |
 | --- | --- |
-|  |  |
-|  |  |
+| 1 | Como usuario, deseo una aplicación para almacenamiento de galerías de imágenes en bases de datos no relacionales con redundancia. |
+| 2 | Como usuario, deseo un sistema cliente/servidor. |
+| 3 | Como usuario, deseo que el sistema cuente con los siguientes elementos: ServerLibrary, RAIDLibrary, MetadataDB y MyIDE. |
+
+## Historias de Usuario ServerLibrary
+
+## Historias de Usuario RaidLibrary
+
+## Historias de Usuario MetadataDB
+
+## Historias de Usuario MyIDE
 
 # 2. Distribución de historias de usuario por criticalidad.
 ### a. Alta:
